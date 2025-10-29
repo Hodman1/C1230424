@@ -1,63 +1,90 @@
-// import java.util.Arrays;
-// public class arraystack<T> {
-//     private int top;
-//     private static final int default_capacity = 2;
-//     private T[] stack;
+import java.util.Scanner;
+import java.util.Stack;
+public class ArrayStack {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        Stack<String> stack = new Stack<>();
+        System.out.print("use difault size? (1 = haa, 0 = maya): ");
+        int def = input.nextInt();
+        input.nextLine();
 
-//     public arraystack() {
-//         this(default_capacity);
-//     }
+        int choice;
 
-//     public arraystack(int capacity) {
-//         top = 0;
-//         stack = (T[]) new Object[capacity];
-//     }
+        do {
+            System.out.println("\n=== STACK OPERATIONS MENU ===");
+            System.out.println("1. Push");
+            System.out.println("2. Pop");
+            System.out.println("3. Peek");
+            System.out.println("4. Size");
+            System.out.println("5. Display");
+            System.out.println("6. Search");
+            System.out.println("7. Exit");
+            System.out.print("Enter your choice: ");
+            choice = input.nextInt();
+            input.nextLine(); 
 
-//     public int size() {
-//         return top;
-//     }
+            switch (choice) {
+                case 1:
+                    System.out.print("Enter element to push: ");
+                    String element = input.nextLine();
+                    stack.push(element);
+                    System.out.println(element + " pushed to stack.");
+                    break;
 
-//     public boolean isEmpty() {
-//         return top == 0;
-//     }
+                case 2:
+                    if (stack.isEmpty()) {
+                        System.out.println("Stack is empty! Nothing to pop.");
+                    } else {
+                        String popped = stack.pop();
+                        System.out.println(popped + " popped from stack.");
+                    }
+                    break;
 
-//     public void expand() {  
-//         stack = Arrays.copyOf(stack, stack.length * 2);
-//     }
+                case 3:
+                    if (stack.isEmpty()) {
+                        System.out.println("Stack is empty!");
+                    } else {
+                        System.out.println("Top element is: " + stack.peek());
+                    }
+                    break;
 
-//     public void push(T element) {
-//         if (size() == stack.length) {
-//             expand();
-//         }
-//         stack[top] = element;
-//         top++;
-//     }
+                case 4:
+                    System.out.println("Stack size: " + stack.size());
+                    break;
 
-//     public T pop() {
-//         if (isEmpty()) {
-//             System.out.println("Stack is empty");
-//             return null;
-//         }
-//         top--;
-//         T element = stack[top];
-//         stack[top] = null;
-//         return element;
-//     }
+                case 5:
+                    if (stack.isEmpty()) {
+                        System.out.println("Stack is empty!");
+                    } else {
+                        System.out.println("Stack elements: " + stack);
+                    }
+                    break;
 
-//     public T peek() {
-//         if (isEmpty()) {
-//             System.out.println("Stack is empty");
-//             return null;
-//         }
-//         return stack[top - 1];
-//     }
+                case 6:
+                    if (stack.isEmpty()) {
+                        System.out.println("Stack is empty!");
+                    } else {
+                        System.out.print("Enter element to search: ");
+                        String search = input.nextLine();
+                        int position = stack.search(search);
+                        if (position == -1) {
+                            System.out.println(search + " not found in stack.");
+                        } else {
+                            System.out.println(search + " found at position " + position + " from top.");
+                        }
+                    }
+                    break;
 
-//     public int search(T element) {
-//         for (int i = 0; i < top; i++) {
-//             if (stack[i].equals(element)) {
-//                 return i;
-//             }
-//         }
-//         return -1;
-//     }
-// }
+                case 7:
+                    System.out.println("Exiting program... Goodbye!");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice! Please try again.");
+            }
+
+        } while (choice != 7);
+
+        input.close();
+    }
+}
