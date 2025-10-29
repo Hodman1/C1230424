@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Navbar Dropdown</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Nunito Sans", sans-serif;
+      }
+
+      .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #222;
+        padding: 15px 40px;
+        color: #fff;
+        position: relative;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #fff;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: #ff9800;
+      }
+
+      .menu-toggle {
+        display: none;
+        font-size: 28px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 1024px) and (min-width: 579px) {
+        .navbar {
+          padding: 15px 25px;
+        }
+
+        .nav-links {
+          gap: 20px;
+        }
+
+        .logo {
+          font-size: 1.3rem;
+        }
+
+        .nav-links a {
+          font-size: 0.95rem;
+        }
+      }
+
+      @media (max-width: 578px) {
+        .menu-toggle {
+          display: block;
+        }
+
+        .nav-links {
+          position: absolute;
+          top: 60px;
+          right: 0;
+          flex-direction: column;
+          background-color: #333;
+          /* border-radius: 8px; */
+          width: 180px;
+          transform: translateY(-20px);
+          overflow: hidden;
+          max-height: 300px;
+          opacity: 0;
+          transition: all 0.4s ease;
+          text-align: left;
+          padding-left: 15px;
+        }
+
+        .nav-links li {
+          margin: 10px 0;
+        }
+
+        .nav-links a {
+          display: block;
+          padding: 5px 0;
+        }
+
+        .menu-toggle:hover + .nav-links {
+          max-height: 300px;
+          transform: translateY(0px);
+          transition: all 0.4s ease;
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">MyWebsite</div>
+      <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>

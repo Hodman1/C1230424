@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha5122SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>document</title>
+</head>
+<style>
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+.nav{
+  background: #1e1e2f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+.menu-toggle{
+    display: none;
+    cursor: pointer;
+}
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.pages {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.pages a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.pages a:hover {
+  color: #ff9800;
+}
+@media (max-width :767px){
+    .nav{
+        justify-content: space-around;
+        padding-left:20px ;
+    }
+}
+@media (max-width :578px){
+    .menu-toggle{
+        display: block;
+    }
+    .pages{
+        /* display: none; */
+        opacity: 0;
+        position: absolute;
+        /* transform: translateY(-20px); */
+        /* height: 0; */
+        right: 0;
+        flex-direction: column;
+        background-color: #4c4c8d;
+        top: 50px;
+         max-height: 350px;
+        /* transition: all 0.5s ease; */
+    }
+   
+     .menu-toggle:hover + .pages{
+        max-height: 350px;
+        padding: 30px 50px;
+        opacity: 1;
+        display: block;
+    }
+    .pages li{
+        padding: 10px 0px;
+    }
+     .nav{
+        justify-content: space-between;
+        padding-left:20px ;
+    }
+}
+
+</style>
+<body>
+  <nav class="nav">
+    
+     <div class="logo">Hodman</div>
+    <div class="menu-toggle">
+          <i class="fa-solid fa-bars"></i>
+         </div>
+    <ul class="pages">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</body>
+</html>

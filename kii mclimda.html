@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Elements and Classes</title>
+  <style>
+    /* === Pseudo Classes === */
+    p:hover {
+      color: red;
+      font-weight: bold;
+    }
+
+    input:focus {
+      border: 2px solid orange;
+      font-weight: bold;
+      outline: none;
+    }
+
+    input:valid {
+      border: 2px solid gold;
+    }
+
+    input:invalid {
+      color: blueviolet;
+    }
+
+    input:required {
+      border: 2px solid green;
+    }
+
+    input:disabled {
+      border: 2px solid gray;
+      padding: 5px 10px;
+      border-radius: 10px;
+      cursor: not-allowed;
+    }
+
+    input:checked {
+      background-color: purple;
+    }
+
+    button:active {
+      background-color: aqua;
+    }
+
+    /* === Structure Selectors === */
+    p:first-child {
+      color: blueviolet;
+    }
+
+    p:last-child {
+      color: yellow;
+    }
+
+    p:not(.special) {
+      background-color: aquamarine;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    /* === Pseudo Elements === */
+    p.special::before {
+      content: "💡 ";
+      font-weight: bold;
+      color: orange;
+    }
+
+    input::placeholder {
+      color: purple;
+      font-size: 12px;
+      font-style: italic;
+    }
+
+    button::before {
+      content: "⭐ ";
+    }
+
+    button::after {
+      content: " ⭐";
+    }
+
+    button:not(.main-btn) {
+      background-color: aqua;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    button:empty {
+      display: none;
+    }
+
+    /* === Image Section === */
+    .image-container {
+      width: 90%;
+      height: 400px;
+      margin: 50px auto;
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .image-container::before {
+      content: "";
+      width: 200px;
+      height: 200px;
+      background-color: rgba(255, 0, 0, 0.2);
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      border-radius: 50%;
+    }
+
+    .image-box {
+      width: 300px;
+      height: 200px;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      margin: 40px auto;
+    }
+
+    .image-box::before {
+      content: "Last Car Model";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      padding: 8px;
+      text-align: center;
+      font-size: 16px;
+      opacity: 0;
+      transition: 0.4s;
+    }
+
+    .image-box:hover::before {
+      opacity: 1;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h2>Hodan Osman Hassan</h2>
+
+  <form action="">
+    <input type="text" placeholder="Enter your name" required>
+    <input type="email" placeholder="Enter your email" required disabled>
+
+    <label for="radio1">Check your score</label>
+    <input type="radio" name="radio" id="radio1">
+
+    <label for="radio2">Check your language</label>
+    <input type="radio" name="radio" id="radio2">
+
+    <button>Click Me</button>
+  </form>
+
+  <div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p class="special">This is a special paragraph with before pseudo-element.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <button>hello</button>
+  <button class="main-btn">hello</button>
+  <button>hello</button>
+
+  <div class="image-container">
+    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US.png" alt="">
+  </div>
+
+  <div class="image-box">
+    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US.png" alt="">
+  </div>
+
+</body>
+</html>

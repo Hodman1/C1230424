@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>task10</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff7f4;
+      color: #222;
+    }
+
+    .hero {
+      padding: 100px 10%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 60px;
+    }
+
+    .hero-text {
+      flex: 1 1 500px;
+      max-width: 550px;
+    }
+
+    .pr {
+      background: #ff6b35;
+      color: #fff;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 64px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #111;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #ff6b35;
+    }
+
+    .description {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 35px;
+      line-height: 1.7;
+    }
+
+    .travel {
+      display: flex;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .travel h3 {
+      color: #ff6b35;
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .travel p {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .btn {
+      background-color: #ff6b35;
+      color: white;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e85a27;
+    }
+
+    .btn2 {
+      background-color: transparent;
+      border: 2px solid #191717;
+      color: #191717;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn2:hover {
+      background-color: #f8f8f8;
+    }
+
+    .hero-images {
+      flex: 1 1 500px;
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, auto);
+      gap: 25px;
+      justify-items: center;
+      align-items: center;
+    }
+
+    .hero-images img {
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      object-fit: cover;
+    }
+
+    .hero-images img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .img1 {
+      width: 230px;
+      height: 230px;
+      margin-top: 40px;
+    }
+
+    .img2 {
+      width: 260px;
+      height: 370px;
+    }
+
+    .img3 {
+      width: 180px;
+      height: 180px;
+      margin-top: -40px;
+      margin-left: 120px;
+    }
+
+    .img4 {
+      width: 200px;
+      height: 230px;
+      margin-top: -5px;
+      /* margin-left: 90px; */
+    }
+
+   
+  </style>
+</head>
+
+<body>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="pr">✈️ Premium Travel Experiences</p>
+      <h1>Your Next <span>Journey</span> Awaits</h1>
+      <p class="description">
+        Step into a world of wonder — where turquoise seas, ancient cities, and epic landscapes await.
+        Whether you’re chasing hidden gems or famous sights, we craft journeys that ignite your soul
+        and create lifelong memories.
+      </p>
+
+      <div class="travel">
+        <div>
+          <h3>50K+</h3>
+          <p>Happy Travelers</p>
+        </div>
+        <div>
+          <h3>120+</h3>
+          <p>Destinations</p>
+        </div>
+        <div>
+          <h3>15+</h3>
+          <p>Years Experience</p>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn">Explore Destinations</button>
+        <button class="btn2">Learn More</button>
+      </div>
+    </div>
+
+    <div class="hero-images">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="img1" alt="Beach">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" class="img2" alt="Mountains">
+      <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29" class="img3" alt="City">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5qYRVsovp7ZtGKAXRId0MRQdlVisR996X-A&s" class="img4" alt="Pyramids">
+    </div>
+  </section>
+</body>
+</html>

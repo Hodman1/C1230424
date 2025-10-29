@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      display: flex;
+      width: 600px;
+      height: 230px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f3f3f3;
+      border-radius: 10px;
+      overflow: hidden;
+      
+    }
+    .text {
+      flex: 1 1 250px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .text h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .text p {
+      margin-bottom: 15px;
+      color: #555;
+    }
+
+    .text button {
+      background-color: white;
+      border: none;
+      padding: 10px 5vw;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .pic-left img,
+    .pic-right img {
+      width: 250px;
+      height: auto;
+      display: block;
+    }
+
+    .videos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .video-box {
+      position: relative;
+      flex: 2 1 500px;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .video-box video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .video-text {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+    }
+
+    .video-text h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .video-text button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-right: 8px;
+      font-size: 18px;
+    }
+
+    .btn-blue {
+      background-color: #2f66f0;
+      color: white;
+      font-size: 18px;
+    }
+
+    .side-img {
+      position: relative;
+      flex: 1 1 300px;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .side-img img {
+      width: 100%;
+      height: 475px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .side-text {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+    }
+
+    .side-text h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .side-text button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      background-color: #2f66f0;
+      color: white;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="card">
+      <div class="text">
+        <h1>Current Offers</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur .</p>
+        <button>Learn More</button>
+      </div>
+      <div class="pic-left">
+        <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Current-Offers.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="text">
+        <h1>Annual Shareholder Meeting</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia ipsum,</p>
+        <button>Learn More</button>
+      </div>
+      <div class="pic-right">
+        <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/ASM-2025-Homepage-Grid-US.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <section class="videos">
+    <div class="video-box">
+      <video muted>
+        <source src="https://digitalassets.tesla.com/tesla-contents/video/upload/f_auto,q_auto:best/Homepage-FSD-Tablet.mp4" type="video/mp4">
+      </video>
+      <div class="video-text">
+        <h2>Full Self-Driving (Supervised)</h2>
+        <button class="btn-blue">Demo Driver</button>
+        <button>Learn More</button>
+      </div>
+    </div>
+
+    <div class="side-img">
+      <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Features-Desktop.png" alt="">
+      <div class="side-text">
+        <h2>Future That Comes Standard</h2>
+        <button>Discoverr</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
